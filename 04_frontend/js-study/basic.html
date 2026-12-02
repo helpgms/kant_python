@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- on 접두사는 ~할때마다로 해석 이벤트 개념 언제 할지정하는.. -->
+    <!-- ` 이것도 문자열로 사용에 활용됨 -->
+    <!-- onclick 클릭할때마다 호출되는 이벤트, alert() 경고창 띄우기 -->
+    <button onclick="alert('안녕')">헬로</button>
+
+    <p id="msg">클릭하기 전</p>
+    <button id="btn">클릭미</button>
+    <script>
+      // 주석
+      const btn = document.querySelector("#btn");
+      btn.addEventListener("click", () => {
+        alert("클릭");
+        document.querySelector("#msg").textContent = "클릭했습니다.";
+      });
+    </script>
+  </body>
+</html>
