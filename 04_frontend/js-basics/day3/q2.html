@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      .warn {
+        color: red;
+        font-weight: 700;
+      }
+    </style>
+
+    <h2>아메리카노 4,500원</h2>
+    <button id="minus" type="button">-</button>
+    <span id="qty">0</span>
+    <button id="plus" type="button">+</button>
+    <p>합계: <strong id="total">0원</strong></p>
+
+    <textarea
+      id="request"
+      maxlength="30"
+      rows="2"
+      placeholder="요청사항"
+    ></textarea>
+    <span id="req-len">0/30</span>
+  </body>
+</html>
